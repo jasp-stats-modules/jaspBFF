@@ -17,8 +17,13 @@ bffOneSampleZTest(
   plotWidth = 420,
   priorDispersionR = 1,
   sampleSize = 0,
-  zStatistic = 0
+  zStatistic = 0,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 One Sample Z-Test

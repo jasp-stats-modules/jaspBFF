@@ -18,8 +18,13 @@ bffIndependentSamplesTTest(
   priorDispersionR = 1,
   sampleSizeGroup1 = 0,
   sampleSizeGroup2 = 0,
-  tStatistic = 0
+  tStatistic = 0,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Independent Samples T-Test
