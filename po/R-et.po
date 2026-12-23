@@ -2,110 +2,114 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBFF 0.95.0\n"
 "POT-Creation-Date: 2025-06-21 03:50\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/jaspbff-r/"
+"et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "One Sample Z-Test Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Ühe valimi Z-testi Bayesi faktori funktsiooni koondtabel"
 
 msgid "One Sample T-Test Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Ühe valimi t-testi Bayesi faktori funktsiooni koondtabel"
 
 msgid "Independent Samples Z-Test Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Sõltumatute valimite Z-testi Bayesi faktori funktsiooni koondtabel"
 
 msgid "Independent Samples T-Test Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Sõltumatute valimite t-testi Bayesi faktori funktsiooni koondtabel"
 
 msgid "Regression Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Regressiooni Bayesi faktori funktsiooni koondtabel"
 
 msgid "ANOVA Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "ANOVA Bayesi faktori funktsiooni koondtabel"
 
 msgid "Chi² Test Bayes Factor Function Summary Table"
-msgstr ""
+msgstr "Hii-ruut-testi Bayesi faktori funktsiooni koondtabel"
 
 msgid "Prior Mode"
-msgstr ""
+msgstr "Eeljaotuse mood"
 
 msgid "Prior mode corresponds to %1$s."
-msgstr ""
+msgstr "Eeljaotuse mood vastab väärtusele %1$s."
 
 msgid "The Bayes factor function was estimated with prior dispersion r = %1$.2f."
 msgstr ""
+"Bayesi faktori funktsiooni hindamisel kasutati eeljaotuse hajuvust r = "
+"%1$.2f."
 
 msgid "One Sample Z-Test Bayes Factor"
-msgstr ""
+msgstr "Ühe valimi Z-testi Bayesi faktor"
 
 msgid "One Sample T-Test Bayes Factor"
-msgstr ""
+msgstr "Ühe valimi t-testi Bayesi faktor"
 
 msgid "Independent Samples Z-Test Bayes Factor"
-msgstr ""
+msgstr "Sõltumatute valimite Z-testi Bayesi faktor"
 
 msgid "Independent Samples T-Test Bayes Factor"
-msgstr ""
+msgstr "Sõltumatute valimite t-testi Bayesi faktor"
 
 msgid "Regression Bayes Factor"
-msgstr ""
+msgstr "Regressiooni Bayesi faktor"
 
 msgid "ANOVA Bayes Factor"
-msgstr ""
+msgstr "ANOVA Bayesi faktor"
 
 msgid "Chi² Test Bayes Factor"
-msgstr ""
+msgstr "Hii-ruut-testi Bayesi faktor"
 
 msgid "One Sample Z-Test Bayes Factor Function"
-msgstr ""
+msgstr "Ühe valimi Z-testi Bayesi faktori funktsioon"
 
 msgid "One Sample T-Test Bayes Factor Function"
-msgstr ""
+msgstr "Ühe valimi t-testi Bayesi faktori funktsioon"
 
 msgid "Independent Samples Z-Test Bayes Factor Function"
-msgstr ""
+msgstr "Sõltumatute valimite Z-testi Bayesi faktori funktsioon"
 
 msgid "Independent Samples T-Test Bayes Factor Function"
-msgstr ""
+msgstr "Sõltumatute valimite t-testi Bayesi faktori funktsioon"
 
 msgid "Regression Bayes Factor Function"
-msgstr ""
+msgstr "Regressiooni Bayesi faktori funktsioon"
 
 msgid "ANOVA Bayes Factor Function"
-msgstr ""
+msgstr "ANOVA Bayesi faktori funktsioon"
 
 msgid "Chi² Test Bayes Factor Function"
-msgstr ""
+msgstr "Hii-ruut-testi Bayesi faktori funktsioon"
 
 msgid "BFF"
-msgstr ""
+msgstr "BFF"
 
 msgid "user prior"
-msgstr ""
+msgstr "kasutaja eeljaotus"
 
 msgid "%1$s==%2$s~\"(at mode %3$s)\""
-msgstr ""
+msgstr "%1$s==%2$s~\"(moodi %3$s korral)\""
 
 msgid "Some Bayes factors were infinite"
-msgstr ""
+msgstr "Mõned Bayesi faktorid olid lõpmatud"
 
 msgid "Prior mode (%1$s)"
-msgstr ""
+msgstr "Eeljaotuse mood (%1$s)"
 
 msgid "Prior and Posterior Plot"
-msgstr ""
+msgstr "Eel- ja järeljaotuse graafik"
 
 msgid "Cohen's d"
-msgstr ""
+msgstr "Coheni d"
 
 msgid "Cohen's f"
-msgstr ""
+msgstr "Coheni f"
 
 msgid "Cohen's w"
-msgstr ""
+msgstr "Coheni w"
